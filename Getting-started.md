@@ -54,9 +54,13 @@ After setting up BIBRA, you can test the configuration with the command:
 
     bibra list-projects
 
-To extract metadata from a PDF, try a command like
+To extract metadata from a PDF, try a command
 
     bibra extract greylitlm path/to/mydoc.pdf
+
+To extract metadata from a URL, try a command
+
+    bibra extract-url greylitlm <URL>
 
 To run the BIBRA user interface, use the command
 
