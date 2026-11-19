@@ -60,6 +60,6 @@ To extract metadata from a PDF, try a command like
 
 To run the BIBRA user interface, use the command
 
-    uvicorn bibra.main:app
+    bibra serve
 
-This will open up the BIBRA web UI on http://localhost:8000 . You can use e.g. `--port 12345` to set another port.
+This will open up the BIBRA web UI on http://localhost:8000 . You can use e.g. `--port 12345` to set another port and `--host <address>` to bind the server to non-default interface address.
